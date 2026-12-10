@@ -1,0 +1,3 @@
+# Static download page only; the Java app itself is not built here
+[build]
+  publish = "site"

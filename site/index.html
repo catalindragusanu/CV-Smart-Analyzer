@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Smart Analyzer: rank CVs against a job description</title>
+<meta name="description" content="A free desktop app that reads CVs and ranks them against a job description.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 1.05rem/1.6 system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin-bottom: .5rem; }
+  h2 { margin-top: 2.5rem; font-size: 1.25rem; }
+  .button { display: inline-block; background: #0066cc; color: #fff; padding: .8rem 1.5rem; border-radius: 2rem; text-decoration: none; font-weight: 600; }
+  code { background: rgba(128,128,128,.18); padding: .1rem .35rem; border-radius: .3rem; overflow-wrap: anywhere; }
+  footer { margin-top: 3rem; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>CV Smart Analyzer</h1>
+  <p>A desktop app that reads CVs and ranks them against a job description. It runs on your computer.</p>
+  <p><a class="button" href="https://github.com/catalindragusanu/CV-Smart-Analyzer/releases/download/v1.0.0/CVSmartAnalyzer-1.0.0.jar">Download version 1.0.0 (.jar)</a></p>
+  <p>You need <a href="https://adoptium.net/temurin/releases/?version=25">Java 25 or newer</a>. The file is large because it includes the language models.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads PDF, DOCX, DOC and TXT files up to 10 MB each</li>
+    <li>Picks out contact details, skills, education and experience</li>
+    <li>Scores each CV: 60% keyword match and 40% text similarity</li>
+    <li>Ranks every CV in a folder, best match first</li>
+  </ul>
+
+  <h2>How to run it</h2>
+  <ol>
+    <li>Install Java 25.</li>
+    <li>Download the file above.</li>
+    <li>In the download folder, run <code>java -jar CVSmartAnalyzer-1.0.0.jar</code></li>
+    <li>Add a job description, choose your folder of CVs and read the ranking.</li>
+  </ol>
+</main>
+<footer>
+  <a href="https://github.com/catalindragusanu/CV-Smart-Analyzer">Source code</a> (MIT licence) ·
+  <a href="https://portfoliocatalindragusqanu.netlify.app/projects/cv-smart-analyzer/">About this project</a>
+</footer>
+</body>
+</html>
